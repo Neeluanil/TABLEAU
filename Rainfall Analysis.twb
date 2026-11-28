@@ -1,0 +1,2610 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1022.1645                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='9ba06ee4a57e29f0afb07763e5d90649cac909b9abfc7448c4c30c3326d1b5e5' _.fcp.WorkbookFingerprinting.true...creator-author-id='9ba06ee4a57e29f0afb07763e5d90649cac909b9abfc7448c4c30c3326d1b5e5' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='9ba06ee4a57e29f0afb07763e5d90649cac909b9abfc7448c4c30c3326d1b5e5' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='9ba06ee4a57e29f0afb07763e5d90649cac909b9abfc7448c4c30c3326d1b5e5' original-version='18.1' source-build='2026.3.0 (20263.26.1022.1645)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='district wise rainfall normal' inline='true' name='federated.0jnsths0ix469o14834z11g3k5gs' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='district wise rainfall normal' name='textscan.0m390j90k00p1d1fsjeqh108eeb5'>
+            <connection class='textscan' directory='C:/Users/wwwne/Downloads/Tableau Project (2)/Tableau Project/Tableau Project/project 10' filename='district wise rainfall normal.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0m390j90k00p1d1fsjeqh108eeb5' name='district wise rainfall normal.csv' table='[district wise rainfall normal#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='STATE_UT_NAME' ordinal='0' />
+            <column datatype='string' name='DISTRICT' ordinal='1' />
+            <column datatype='real' name='JAN' ordinal='2' />
+            <column datatype='real' name='FEB' ordinal='3' />
+            <column datatype='real' name='MAR' ordinal='4' />
+            <column datatype='real' name='APR' ordinal='5' />
+            <column datatype='real' name='MAY' ordinal='6' />
+            <column datatype='real' name='JUN' ordinal='7' />
+            <column datatype='real' name='JUL' ordinal='8' />
+            <column datatype='real' name='AUG' ordinal='9' />
+            <column datatype='real' name='SEP' ordinal='10' />
+            <column datatype='real' name='OCT' ordinal='11' />
+            <column datatype='real' name='NOV' ordinal='12' />
+            <column datatype='real' name='DEC' ordinal='13' />
+            <column datatype='real' name='ANNUAL' ordinal='14' />
+            <column datatype='real' name='Jan-Feb' ordinal='15' />
+            <column datatype='real' name='Mar-May' ordinal='16' />
+            <column datatype='real' name='Jun-Sep' ordinal='17' />
+            <column datatype='real' name='Oct-Dec' ordinal='18' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>STATE_UT_NAME</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[STATE_UT_NAME]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>STATE_UT_NAME</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DISTRICT</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[DISTRICT]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>DISTRICT</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>JAN</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[JAN]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>JAN</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FEB</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[FEB]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>FEB</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MAR</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MAR]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>MAR</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>APR</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[APR]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>APR</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MAY</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MAY]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>MAY</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>JUN</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[JUN]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>JUN</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>JUL</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[JUL]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>JUL</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AUG</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[AUG]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>AUG</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SEP</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[SEP]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>SEP</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OCT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[OCT]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>OCT</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NOV</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[NOV]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>NOV</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DEC</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[DEC]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>DEC</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ANNUAL</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ANNUAL]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>ANNUAL</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Jan-Feb</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Jan-Feb]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>Jan-Feb</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Mar-May</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Mar-May]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>Mar-May</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Jun-Sep</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Jun-Sep]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>Jun-Sep</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Oct-Dec</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Oct-Dec]</local-name>
+            <parent-name>[district wise rainfall normal.csv]</parent-name>
+            <remote-alias>Oct-Dec</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Annual' datatype='real' name='[ANNUAL]' role='measure' type='quantitative' />
+      <column datatype='real' name='[APR]' role='measure' type='quantitative' />
+      <column datatype='real' name='[AUG]' role='measure' type='quantitative' />
+      <column datatype='real' name='[DEC]' role='measure' type='quantitative' />
+      <column caption='District' datatype='string' name='[DISTRICT]' role='dimension' type='nominal' />
+      <column datatype='real' name='[FEB]' role='measure' type='quantitative' />
+      <column datatype='real' name='[JAN]' role='measure' type='quantitative' />
+      <column datatype='real' name='[JUL]' role='measure' type='quantitative' />
+      <column datatype='real' name='[JUN]' role='measure' type='quantitative' />
+      <column datatype='real' name='[Jan-Feb]' role='measure' type='quantitative' />
+      <column datatype='real' name='[Jun-Sep]' role='measure' type='quantitative' />
+      <column datatype='real' name='[MAR]' role='measure' type='quantitative' />
+      <column datatype='real' name='[MAY]' role='measure' type='quantitative' />
+      <column datatype='real' name='[Mar-May]' role='measure' type='quantitative' />
+      <column datatype='real' name='[NOV]' role='measure' type='quantitative' />
+      <column datatype='real' name='[OCT]' role='measure' type='quantitative' />
+      <column datatype='real' name='[Oct-Dec]' role='measure' type='quantitative' />
+      <column datatype='real' name='[SEP]' role='measure' type='quantitative' />
+      <column caption='State Ut Name' datatype='string' name='[STATE_UT_NAME]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='district wise rainfall normal.csv' datatype='table' name='[__tableau_internal_object_id__].[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]' role='measure' type='quantitative' />
+      <column-instance column='[__tableau_internal_object_id__].[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Jan-Feb]' derivation='Avg' name='[avg:Jan-Feb:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Jun-Sep]' derivation='Avg' name='[avg:Jun-Sep:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Mar-May]' derivation='Avg' name='[avg:Mar-May:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Oct-Dec]' derivation='Avg' name='[avg:Oct-Dec:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[ANNUAL]' derivation='Sum' name='[sum:ANNUAL:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[APR]' derivation='Sum' name='[sum:APR:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[AUG]' derivation='Sum' name='[sum:AUG:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[DEC]' derivation='Sum' name='[sum:DEC:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[FEB]' derivation='Sum' name='[sum:FEB:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[JAN]' derivation='Sum' name='[sum:JAN:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[JUL]' derivation='Sum' name='[sum:JUL:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[JUN]' derivation='Sum' name='[sum:JUN:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Jan-Feb]' derivation='Sum' name='[sum:Jan-Feb:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Jun-Sep]' derivation='Sum' name='[sum:Jun-Sep:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[MAR]' derivation='Sum' name='[sum:MAR:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[MAY]' derivation='Sum' name='[sum:MAY:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Mar-May]' derivation='Sum' name='[sum:Mar-May:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[NOV]' derivation='Sum' name='[sum:NOV:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[OCT]' derivation='Sum' name='[sum:OCT:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Oct-Dec]' derivation='Sum' name='[sum:Oct-Dec:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[SEP]' derivation='Sum' name='[sum:SEP:qk]' pivot='key' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/wwwne/AppData/Local/Temp/TableauTemp/#TableauTemp_13qqsmc18n2bal1cftg920ywil8e.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/19/2026 03:19:57 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>STATE_UT_NAME</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[STATE_UT_NAME]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>STATE_UT_NAME</remote-alias>
+              <ordinal>0</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>35</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DISTRICT</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[DISTRICT]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DISTRICT</remote-alias>
+              <ordinal>1</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>637</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>JAN</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[JAN]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>JAN</remote-alias>
+              <ordinal>2</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>301</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>FEB</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[FEB]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>FEB</remote-alias>
+              <ordinal>3</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>309</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MAR</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MAR]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MAR</remote-alias>
+              <ordinal>4</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>349</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>APR</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[APR]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>APR</remote-alias>
+              <ordinal>5</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>372</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MAY</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MAY]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MAY</remote-alias>
+              <ordinal>6</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>457</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>JUN</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[JUN]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>JUN</remote-alias>
+              <ordinal>7</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>547</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>JUL</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[JUL]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>JUL</remote-alias>
+              <ordinal>8</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>570</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>AUG</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[AUG]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>AUG</remote-alias>
+              <ordinal>9</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>569</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SEP</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[SEP]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SEP</remote-alias>
+              <ordinal>10</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>543</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>OCT</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[OCT]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>OCT</remote-alias>
+              <ordinal>11</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>507</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>NOV</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[NOV]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>NOV</remote-alias>
+              <ordinal>12</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>349</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DEC</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[DEC]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DEC</remote-alias>
+              <ordinal>13</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>263</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ANNUAL</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ANNUAL]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ANNUAL</remote-alias>
+              <ordinal>14</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>591</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Jan-Feb</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Jan-Feb]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Jan-Feb</remote-alias>
+              <ordinal>15</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>399</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Mar-May</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Mar-May]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Mar-May</remote-alias>
+              <ordinal>16</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>511</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Jun-Sep</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Jun-Sep]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Jun-Sep</remote-alias>
+              <ordinal>17</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>592</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Oct-Dec</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Oct-Dec]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Oct-Dec</remote-alias>
+              <ordinal>18</ordinal>
+              <family>district wise rainfall normal.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>524</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:JUN:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:APR:qk]&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:DEC:qk]&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:MAY:qk]&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[avg:Jan-Feb:qk]&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:Jan-Feb:qk]&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:FEB:qk]&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:AUG:qk]&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[avg:Oct-Dec:qk]&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:Oct-Dec:qk]&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:JAN:qk]&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[avg:Mar-May:qk]&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:Mar-May:qk]&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:NOV:qk]&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:SEP:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[avg:Jun-Sep:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:Jun-Sep:qk]&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:JUL:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:ANNUAL:qk]&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:OCT:qk]&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[sum:MAR:qk]&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[__tableau_internal_object_id__].[cnt:district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='district wise rainfall normal.csv' id='district wise rainfall normal.csv_ECBA8FD0A3EB45DFA0AE503677EC0ADC'>
+            <properties context=''>
+              <relation connection='textscan.0m390j90k00p1d1fsjeqh108eeb5' name='district wise rainfall normal.csv' table='[district wise rainfall normal#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='STATE_UT_NAME' ordinal='0' />
+                  <column datatype='string' name='DISTRICT' ordinal='1' />
+                  <column datatype='real' name='JAN' ordinal='2' />
+                  <column datatype='real' name='FEB' ordinal='3' />
+                  <column datatype='real' name='MAR' ordinal='4' />
+                  <column datatype='real' name='APR' ordinal='5' />
+                  <column datatype='real' name='MAY' ordinal='6' />
+                  <column datatype='real' name='JUN' ordinal='7' />
+                  <column datatype='real' name='JUL' ordinal='8' />
+                  <column datatype='real' name='AUG' ordinal='9' />
+                  <column datatype='real' name='SEP' ordinal='10' />
+                  <column datatype='real' name='OCT' ordinal='11' />
+                  <column datatype='real' name='NOV' ordinal='12' />
+                  <column datatype='real' name='DEC' ordinal='13' />
+                  <column datatype='real' name='ANNUAL' ordinal='14' />
+                  <column datatype='real' name='Jan-Feb' ordinal='15' />
+                  <column datatype='real' name='Mar-May' ordinal='16' />
+                  <column datatype='real' name='Jun-Sep' ordinal='17' />
+                  <column datatype='real' name='Oct-Dec' ordinal='18' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='rainfall in india 1901-2015' inline='true' name='federated.0aiit900mm7k1q1fv4xzn1w9eopq' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='rainfall in india 1901-2015' name='textscan.0z6r1uc0dz2qln1ctmaen1wyd2gy'>
+            <connection class='textscan' directory='C:/Users/wwwne/Downloads/Tableau Project (2)/Tableau Project/Tableau Project/project 10' filename='rainfall in india 1901-2015.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0z6r1uc0dz2qln1ctmaen1wyd2gy' name='rainfall in india 1901-2015.csv' table='[rainfall in india 1901-2015#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='SUBDIVISION' ordinal='0' />
+            <column datatype='integer' name='YEAR' ordinal='1' />
+            <column datatype='real' name='JAN' ordinal='2' />
+            <column datatype='real' name='FEB' ordinal='3' />
+            <column datatype='real' name='MAR' ordinal='4' />
+            <column datatype='real' name='APR' ordinal='5' />
+            <column datatype='real' name='MAY' ordinal='6' />
+            <column datatype='real' name='JUN' ordinal='7' />
+            <column datatype='real' name='JUL' ordinal='8' />
+            <column datatype='real' name='AUG' ordinal='9' />
+            <column datatype='real' name='SEP' ordinal='10' />
+            <column datatype='real' name='OCT' ordinal='11' />
+            <column datatype='real' name='NOV' ordinal='12' />
+            <column datatype='real' name='DEC' ordinal='13' />
+            <column datatype='real' name='ANNUAL' ordinal='14' />
+            <column datatype='real' name='Jan-Feb' ordinal='15' />
+            <column datatype='real' name='Mar-May' ordinal='16' />
+            <column datatype='real' name='Jun-Sep' ordinal='17' />
+            <column datatype='real' name='Oct-Dec' ordinal='18' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SUBDIVISION</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SUBDIVISION]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>SUBDIVISION</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>YEAR</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[YEAR]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>YEAR</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>JAN</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[JAN]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>JAN</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FEB</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[FEB]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>FEB</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MAR</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MAR]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>MAR</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>APR</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[APR]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>APR</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MAY</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MAY]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>MAY</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>JUN</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[JUN]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>JUN</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>JUL</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[JUL]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>JUL</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AUG</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[AUG]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>AUG</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SEP</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[SEP]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>SEP</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OCT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[OCT]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>OCT</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NOV</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[NOV]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>NOV</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DEC</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[DEC]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>DEC</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ANNUAL</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ANNUAL]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>ANNUAL</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Jan-Feb</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Jan-Feb]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>Jan-Feb</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Mar-May</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Mar-May]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>Mar-May</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Jun-Sep</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Jun-Sep]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>Jun-Sep</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Oct-Dec</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Oct-Dec]</local-name>
+            <parent-name>[rainfall in india 1901-2015.csv]</parent-name>
+            <remote-alias>Oct-Dec</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Annual' datatype='real' name='[ANNUAL]' role='measure' type='quantitative' />
+      <column caption='Subdivision' datatype='string' name='[SUBDIVISION]' role='dimension' type='nominal' />
+      <column caption='Year' datatype='integer' name='[YEAR]' role='dimension' type='quantitative' />
+      <column caption='rainfall in india 1901-2015.csv' datatype='table' name='[__tableau_internal_object_id__].[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/wwwne/AppData/Local/Temp/TableauTemp/#TableauTemp_1s4k8xt0w18miy1fiequo1eo8mgz.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/19/2026 03:30:53 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>SUBDIVISION</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[SUBDIVISION]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SUBDIVISION</remote-alias>
+              <ordinal>0</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>36</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>YEAR</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[YEAR]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>YEAR</remote-alias>
+              <ordinal>1</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>115</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>JAN</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[JAN]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>JAN</remote-alias>
+              <ordinal>2</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>648</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>FEB</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[FEB]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>FEB</remote-alias>
+              <ordinal>3</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>664</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MAR</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MAR]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MAR</remote-alias>
+              <ordinal>4</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>760</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>APR</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[APR]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>APR</remote-alias>
+              <ordinal>5</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>885</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MAY</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MAY]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MAY</remote-alias>
+              <ordinal>6</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1211</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>JUN</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[JUN]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>JUN</remote-alias>
+              <ordinal>7</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1823</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>JUL</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[JUL]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>JUL</remote-alias>
+              <ordinal>8</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1987</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>AUG</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[AUG]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>AUG</remote-alias>
+              <ordinal>9</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2011</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SEP</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[SEP]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SEP</remote-alias>
+              <ordinal>10</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1842</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>OCT</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[OCT]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>OCT</remote-alias>
+              <ordinal>11</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1381</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>NOV</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[NOV]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>NOV</remote-alias>
+              <ordinal>12</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>828</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DEC</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[DEC]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DEC</remote-alias>
+              <ordinal>13</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>575</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ANNUAL</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ANNUAL]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ANNUAL</remote-alias>
+              <ordinal>14</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2583</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Jan-Feb</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Jan-Feb]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Jan-Feb</remote-alias>
+              <ordinal>15</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>947</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Mar-May</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Mar-May]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Mar-May</remote-alias>
+              <ordinal>16</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1564</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Jun-Sep</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Jun-Sep]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Jun-Sep</remote-alias>
+              <ordinal>17</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2483</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Oct-Dec</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Oct-Dec]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Oct-Dec</remote-alias>
+              <ordinal>18</ordinal>
+              <family>rainfall in india 1901-2015.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1710</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='rainfall in india 1901-2015.csv' id='rainfall in india 1901-2015.csv_8DD9C183B8C7486AA130FACE27D80B87'>
+            <properties context=''>
+              <relation connection='textscan.0z6r1uc0dz2qln1ctmaen1wyd2gy' name='rainfall in india 1901-2015.csv' table='[rainfall in india 1901-2015#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='SUBDIVISION' ordinal='0' />
+                  <column datatype='integer' name='YEAR' ordinal='1' />
+                  <column datatype='real' name='JAN' ordinal='2' />
+                  <column datatype='real' name='FEB' ordinal='3' />
+                  <column datatype='real' name='MAR' ordinal='4' />
+                  <column datatype='real' name='APR' ordinal='5' />
+                  <column datatype='real' name='MAY' ordinal='6' />
+                  <column datatype='real' name='JUN' ordinal='7' />
+                  <column datatype='real' name='JUL' ordinal='8' />
+                  <column datatype='real' name='AUG' ordinal='9' />
+                  <column datatype='real' name='SEP' ordinal='10' />
+                  <column datatype='real' name='OCT' ordinal='11' />
+                  <column datatype='real' name='NOV' ordinal='12' />
+                  <column datatype='real' name='DEC' ordinal='13' />
+                  <column datatype='real' name='ANNUAL' ordinal='14' />
+                  <column datatype='real' name='Jan-Feb' ordinal='15' />
+                  <column datatype='real' name='Mar-May' ordinal='16' />
+                  <column datatype='real' name='Jun-Sep' ordinal='17' />
+                  <column datatype='real' name='Oct-Dec' ordinal='18' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Monsoon Season'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='rainfall in india 1901-2015' name='federated.0aiit900mm7k1q1fv4xzn1w9eopq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0aiit900mm7k1q1fv4xzn1w9eopq'>
+            <column datatype='real' name='[Jun-Sep]' role='measure' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[YEAR]' role='dimension' type='quantitative' />
+            <column-instance column='[Jun-Sep]' derivation='Avg' name='[avg:Jun-Sep:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[YEAR]' derivation='None' name='[none:YEAR:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#a0cbe8' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0aiit900mm7k1q1fv4xzn1w9eopq].[avg:Jun-Sep:qk]</rows>
+        <cols>[federated.0aiit900mm7k1q1fv4xzn1w9eopq].[none:YEAR:qk]</cols>
+      </table>
+      <simple-id uuid='{7DAB8C3C-157A-470D-BE46-7ADE71BACE47}' />
+    </worksheet>
+    <worksheet name='Rainfall by State'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='district wise rainfall normal' name='federated.0jnsths0ix469o14834z11g3k5gs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jnsths0ix469o14834z11g3k5gs'>
+            <column caption='Annual' datatype='real' name='[ANNUAL]' role='measure' type='quantitative' />
+            <column caption='State Ut Name' datatype='string' name='[STATE_UT_NAME]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[ANNUAL]' derivation='Avg' name='[avg:ANNUAL:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[STATE_UT_NAME]' derivation='None' name='[none:STATE_UT_NAME:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]' direction='DESC' using='[federated.0jnsths0ix469o14834z11g3k5gs].[avg:ANNUAL:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#59a14f' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jnsths0ix469o14834z11g3k5gs].[avg:ANNUAL:qk]</rows>
+        <cols>[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]</cols>
+      </table>
+      <simple-id uuid='{21DBD4EA-A35D-40B8-BADB-981891EE4CD9}' />
+    </worksheet>
+    <worksheet name='State wise report of seasons'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='district wise rainfall normal' name='federated.0jnsths0ix469o14834z11g3k5gs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jnsths0ix469o14834z11g3k5gs'>
+            <column datatype='real' name='[Jan-Feb]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Jun-Sep]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Mar-May]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Oct-Dec]' role='measure' type='quantitative' />
+            <column caption='State Ut Name' datatype='string' name='[STATE_UT_NAME]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Jan-Feb]' derivation='Avg' name='[avg:Jan-Feb:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Jun-Sep]' derivation='Avg' name='[avg:Jun-Sep:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Mar-May]' derivation='Avg' name='[avg:Mar-May:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Oct-Dec]' derivation='Avg' name='[avg:Oct-Dec:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[STATE_UT_NAME]' derivation='None' name='[none:STATE_UT_NAME:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0jnsths0ix469o14834z11g3k5gs].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[avg:Jan-Feb:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[avg:Jun-Sep:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[avg:Mar-May:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0jnsths0ix469o14834z11g3k5gs].[avg:Oct-Dec:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0jnsths0ix469o14834z11g3k5gs].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#e799b3' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]</rows>
+        <cols>([federated.0jnsths0ix469o14834z11g3k5gs].[:Measure Names] * [federated.0jnsths0ix469o14834z11g3k5gs].[Multiple Values])</cols>
+      </table>
+      <simple-id uuid='{CD6657C2-230F-4746-99FD-B3AA71F048DF}' />
+    </worksheet>
+    <worksheet name='Top 10 states with high rainfall'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='district wise rainfall normal' name='federated.0jnsths0ix469o14834z11g3k5gs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jnsths0ix469o14834z11g3k5gs'>
+            <column caption='Annual' datatype='real' name='[ANNUAL]' role='measure' type='quantitative' />
+            <column caption='State Ut Name' datatype='string' name='[STATE_UT_NAME]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[ANNUAL]' derivation='Avg' name='[avg:ANNUAL:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[STATE_UT_NAME]' derivation='None' name='[none:STATE_UT_NAME:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='AVG([ANNUAL])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:STATE_UT_NAME:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]' direction='DESC' using='[federated.0jnsths0ix469o14834z11g3k5gs].[avg:ANNUAL:qk]' />
+          <slices>
+            <column>[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#d4a6c8' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jnsths0ix469o14834z11g3k5gs].[avg:ANNUAL:qk]</rows>
+        <cols>[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]</cols>
+      </table>
+      <simple-id uuid='{05228D30-AFA5-4006-A6D5-C7D144A5BBB3}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='860' maxwidth='1620' minheight='560' minwidth='1620' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='33333' id='3' name='Rainfall by State' w='33333' x='9198' y='18779' />
+        <zone h='33333' id='5' name='Monsoon Season' w='33333' x='58519' y='17136' />
+        <zone h='33333' id='6' name='Top 10 states with high rainfall' w='33333' x='9938' y='60446' />
+        <zone h='33333' id='7' name='State wise report of seasons' w='33333' x='60309' y='60446' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1200' minheight='1200' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='9' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98122' id='8' param='vert' type-v2='layout-flow' w='99012' x='494' y='939'>
+                <zone fixed-size='280' h='33333' id='5' is-fixed='true' name='Monsoon Season' w='33333' x='58519' y='17136'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='33333' id='3' is-fixed='true' name='Rainfall by State' w='33333' x='9198' y='18779'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='33333' id='6' is-fixed='true' name='Top 10 states with high rainfall' w='33333' x='9938' y='60446'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='33333' id='7' is-fixed='true' name='State wise report of seasons' w='33333' x='60309' y='60446'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{2C6A6423-8D1A-4652-8F73-EADA6A15CF73}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='63'>
+    <window class='worksheet' name='Rainfall by State'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C4C4ED86-CFBE-4411-AF9F-98A5C0B6AD13}' />
+    </window>
+    <window class='worksheet' name='Monsoon Season'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0aiit900mm7k1q1fv4xzn1w9eopq].[none:YEAR:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C03B6886-AFCF-4FE1-8DB8-A1684E1FE90C}' />
+    </window>
+    <window class='worksheet' name='Top 10 states with high rainfall'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{45A802B4-5809-473D-8706-B0FAE75CE857}' />
+    </window>
+    <window class='worksheet' name='State wise report of seasons'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0aiit900mm7k1q1fv4xzn1w9eopq].[none:SUBDIVISION:nk]</field>
+            <field>[federated.0jnsths0ix469o14834z11g3k5gs].[:Measure Names]</field>
+            <field>[federated.0jnsths0ix469o14834z11g3k5gs].[none:STATE_UT_NAME:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4B2A5C09-3F08-4D6F-A101-8A3784B4BD47}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Monsoon Season'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Rainfall by State'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='State wise report of seasons' />
+        <viewpoint name='Top 10 states with high rainfall'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{D9AA4DF6-0F1F-47CA-89EA-A5705065F698}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Monsoon Season' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Rainfall by State' width='192'>
+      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
+      CAAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='State wise report of seasons' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Top 10 states with high rainfall' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
